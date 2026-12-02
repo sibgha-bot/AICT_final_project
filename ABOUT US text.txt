@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loop & Bloom | About Us</title>
+
+</head>
+<body>
+<header>
+<img src="LOGO.png"
+     alt="Loop and Bloom Logo"
+     width="200">
+
+<h1>Loop & Bloom!</h1>
+
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="services.html">Our Collection</a>
+<a href="contact.html">Contact</a>
+
+</header><hr><h2>Get to Know Us!</h2>
+<p>
+    Welcome to Loop & Bloom, a little world of creativity,
+    colours and handmade happiness.
+    <br>
+    We believe that every handmade creation carries
+    something special: time, effort and love.
+</p>
+<hr>
+<h2>Our Story</h2>
+<p>
+    Loop & Bloom was created with a love for crochet
+    and the beauty of handmade art.
+    <br>
+    What makes our creations special is the care
+    and creativity put into every stitch.
+    <br>
+    From beautiful crochet flowers to cozy accessories
+    and adorable little treasures, we aim to turn
+    simple yarn into something memorable.
+</p>
+<hr>
+<h2>Our Mission</h2><p>
+    Our mission is to spread happiness through
+    creative and carefully handmade crochet products.
+    <br>
+    We aim to offer unique designs that bring warmth,
+    beauty and a personal touch to everyday life.
+</p>
+<hr>
+<h2>What Makes Us Special?</h2>
+<ul>
+    <li>Handmade creations made with care.</li>
+    <li>Creative and unique designs.</li>
+    <li>Custom orders to match your preferences.</li>
+    <li>Attention to detail in every stitch.</li>
+    <li>A personal touch in every creation.</li>
+</ul>
+<hr>
+<h2>Our Brand Guidelines</h2>
+<h3>Brand Colours</h3><p>
+    Our brand uses soft and dreamy colours
+    that represent creativity, warmth and elegance.
+</p>
+<ul>
+    <li>Lavender – Creativity and calmness.</li>
+    <li>Baby Pink – Warmth and sweetness.</li>
+    <li>Dusty Pink – Elegance and softness.</li>
+    <li>Deep Purple – Creativity and identity.</li>
+    <li>Cream – Simplicity and comfort.</li>
+</ul>
+<h3>Our Brand Personality</h3>
+<p>
+    Loop & Bloom represents creativity, warmth,
+    uniqueness and the beauty of handmade products.
+</p>
+<h3>Our Tagline</h3>
+<p>
+    <b>Handmade with love, Looped with care.</b>
+</p>
+<hr>
+<h3>Loop & Bloom</h3>
+<p>Where Every Stitch Blooms.</p>
+<p>&copy; 2026 Loop & Bloom. All Rights Reserved.</p>
+</body>
+</html>

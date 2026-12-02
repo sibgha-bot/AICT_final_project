@@ -1,0 +1,107 @@
+<!DOCTYPE html><html>
+<head>
+    <title>Loop & Bloom | Home</title><style>
+
+h1, h2, h3 {
+    color: purple;
+    text-align: center;
+}
+
+body {
+    background-color: lavender;
+    text-align: center;
+}
+
+img {
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+a {
+    color: purple;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: deeppink;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #9b72b0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+</style></head><body><header><img src="LOGO.LOOP N BLOOM.png"
+     alt="Loop and Bloom Logo"
+     width="200">
+
+<h1>Loop & Bloom!</h1>
+
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="services.html">Our Collection</a>
+<a href="contact.html">Contact</a>
+
+</header>
+<hr>
+<h2>Little Loops, Endless Love!</h2>
+<p>
+    Welcome to Loop & Bloom, where every stitch
+    is made with love and every creation tells a story.
+    <br>
+    Discover beautiful handmade crochet pieces
+    designed to bring warmth, joy and creativity
+    into your everyday life.
+</p>
+<img src="flowers2.jpeg"
+alt="Beautiful handmade crochet flowers"
+width="500">
+
+<br>
+<a href="services.html">Explore Our Collection</a>
+
+<hr>
+<h2>Explore Our Collections</h2
+><p>
+    Explore our handmade collections, thoughtfully created
+    to bring a little beauty and warmth into your life.
+</p>
+<h3>Bloom Collection</h3>
+<img src="bouquet2.jpeg"
+alt="Handmade crochet flower bouquet"
+width="200">
+
+<p>Beautiful handmade crochet flowers and bouquets.</p>
+<h3>Cozy Collection</h3>
+<img src="mittens.jpeg"
+alt="Handmade crochet mittens"
+width="200">
+
+<p>Comfortable scarves, hats and mittens made with care.</p>
+<h3>Little Treasures</h3>
+<img src="keychain.jpeg"
+alt="Handmade crochet keychains"
+width="200">
+
+<p>Adorable crochet keychains and little accessories.</p><hr><h2>Why Choose Loop & Bloom?</h2><ul>
+    <li>Every product is handmade with care.</li>
+    <li>Unique and creative designs.</li>
+    <li>Custom orders made especially for you.</li>
+    <li>Quality materials and attention to detail.</li>
+</ul>
+<hr>
+<h3>Loop & Bloom</h3>
+<p>Where Every Stitch Blooms.</p>
+<p>&copy; 2026 Loop & Bloom. All Rights Reserved.</p>
+</body>
+</html>
